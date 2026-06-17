@@ -1,0 +1,141 @@
+.po-popular__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 40px;
+}
+
+.po-popular__nav {
+  display: flex;
+  gap: 12px;
+}
+
+.po-popular__prev,
+.po-popular__next {
+  width: 40px;
+  height: 40px;
+  background-color: #b8ced8;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  color: var(--belyy);
+}
+
+.po-popular__prev:hover,
+.po-popular__next:hover {
+  background-color: var(--t-siniy);
+}
+
+.po-popular__prev.swiper-button-disabled,
+.po-popular__next.swiper-button-disabled {
+  opacity: 0.5;
+  cursor: auto;
+}
+
+.po-popular__card {
+  background: var(--belyy);
+  border: 1px solid #eef2f4;
+  border-radius: 12px;
+  padding: 16px;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+}
+
+.po-popular__card-img {
+  width: 100%;
+  height: 180px;
+  background-color: #f5f7fb;
+  border-radius: 8px;
+  margin-bottom: 16px;
+  position: relative;
+  overflow: hidden;
+}
+
+.po-popular__card-img img {
+  width: 100%;
+  height: 100%;
+}
+
+.po-popular__badge {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 10px;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--belyy);
+}
+
+.po-popular__badge--hit {
+  background-color: #179bd7;
+}
+
+.po-popular__badge--new {
+  background-color: #77b94c;
+}
+
+.po-popular__card-title {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--chernyy);
+  line-height: 1.4;
+  margin-bottom: 20px;
+  min-height: 40px;
+}
+
+.po-popular__card-price {
+  margin-bottom: 20px;
+  font-size: 14px;
+  color: #999;
+}
+
+.po-popular__card-price span {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--chernyy);
+}
+
+.po-popular__card-btns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-top: auto;
+}
+
+.po-popular__btn-order {
+  background-color: var(--zelenyy);
+  color: var(--belyy);
+  padding: 10px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  text-align: center;
+  transition: 0.3s ease;
+}
+
+.po-popular__btn-more {
+  border: 1px solid var(--t-siniy);
+  color: var(--t-siniy);
+  padding: 10px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  text-align: center;
+  transition: 0.3s ease;
+}
+
+@media (any-hover: hover) {
+  .po-popular__btn-order:hover {
+    opacity: 0.8;
+  }
+  .po-popular__btn-more:hover {
+    background: var(--t-siniy);
+    color: #fff;
+  }
+}

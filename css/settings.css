@@ -1,0 +1,83 @@
+* {
+  box-sizing: border-box;
+}
+
+:root {
+  --font-family: "Inter", sans-serif;
+  --second-family: "Manrope", sans-serif;
+  --belyy: #fff;
+  --seryy: #f5f7fb;
+  --zelenyy: #77b94c;
+  --siniy: #179bd7;
+  --t-siniy: #064a69;
+  --chernyy: #2b2b2b;
+}
+
+body {
+  font-family: var(--font-family);
+  font-size: clamp(14px, 2vw, 16px);
+  font-weight: 400;
+  line-height: 1.4;
+  background: var(--belyy);
+  height: 100%;
+  margin: 0;
+}
+
+.container {
+  max-width: 1460px;
+  padding: 0 20px;
+  margin: 0 auto;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+h1,
+h2,
+h3 {
+  margin: 0;
+}
+
+p {
+  margin: 0;
+}
+
+ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  padding: 0;
+  border: none;
+  background-color: transparent;
+  cursor: pointer;
+}
+
+h2 {
+  font-family: var(--second-family);
+  font-weight: 600;
+  font-size: clamp(28px, 4vw, 44px);
+  line-height: 1.1;
+  color: var(--t-siniy);
+}
+.title__section {
+  font-family: var(--second-family);
+  font-weight: 600;
+  font-size: clamp(28px, 3vw, 44px);
+  line-height: 100%;
+  color: var(--t-siniy);
+}
+
+section {
+  margin-bottom: 60px;
+}

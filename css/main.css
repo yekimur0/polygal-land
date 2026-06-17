@@ -1,0 +1,13 @@
+@import "./settings.css";
+@import "./components/_po-hero.css";
+@import "./components/_po-catalog.css";
+@import "./components/_po-products.css";
+@import "./components/_po-consult.css";
+@import "./components/_po-compare.css";
+@import "./components/_po-colors.css";
+@import "./components/_po-popular.css";
+@import "./components/_po-advantages.css";
+@import "./components/_po-quiz.css";
+@import "./components/_po-projects.css";
+@import "./components/_po-faq.css";
+@import "./components/_po-contacts.css";

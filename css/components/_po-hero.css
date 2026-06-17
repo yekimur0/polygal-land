@@ -1,0 +1,146 @@
+.po-hero {
+  padding-top: 20px;
+}
+
+.po-hero__wrapper {
+  background-color: var(--seryy);
+  border-radius: 40px;
+  padding: 40px;
+  background-image: url("../../image/hero-bg.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  min-height: 450px;
+  display: flex;
+  align-items: center;
+}
+
+.po-hero__content {
+  max-width: 850px;
+}
+
+.po-hero__badge {
+  display: inline-block;
+  padding: 4px 12px;
+  border: 1px solid var(--siniy);
+  border-radius: 4px;
+  color: var(--t-siniy);
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+.po-hero__title {
+  font-family: var(--second-family);
+  font-weight: 600;
+  font-size: clamp(32px, 5vw, 52px);
+  line-height: 1.1;
+  color: var(--t-siniy);
+  margin-bottom: 24px;
+}
+
+.po-hero__descr {
+  color: var(--chernyy);
+  margin-bottom: 70px;
+  max-width: 600px;
+  line-height: 1.4;
+}
+
+.po-hero__btns {
+  display: flex;
+  gap: 20px;
+}
+
+.btn {
+  padding: 10px 16px;
+  border-radius: 8px;
+  font-weight: 400;
+  font-size: 16px;
+  transition: all 0.3s ease;
+}
+
+.btn--primary {
+  background-color: var(--zelenyy);
+  color: var(--belyy);
+}
+
+.btn--primary:hover {
+  opacity: 0.9;
+}
+
+.btn--outline {
+  border: 1px solid var(--t-siniy);
+  color: var(--t-siniy);
+}
+
+.btn--outline:hover {
+  background-color: var(--t-siniy);
+  color: var(--belyy);
+}
+
+.po-hero__features {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.po-hero__feature {
+  background: linear-gradient(180deg, #2b7a9e 0%, #236482 100%);
+  border-radius: 12px;
+  padding: 14px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  color: var(--belyy);
+}
+
+.po-hero__feature-icon {
+  flex-shrink: 0;
+  width: 60px;
+  height: 60px;
+}
+
+.po-hero__feature-text {
+  font-size: 22px;
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+@media (max-width: 1200px) {
+  .po-hero__wrapper {
+    padding: 20px;
+  }
+
+  .po-hero__features {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 992px) {
+  .po-hero__wrapper {
+    min-height: auto;
+  }
+
+  .po-hero__content {
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 576px) {
+  .po-hero__wrapper {
+    padding: 30px 20px;
+    border-radius: 20px;
+  }
+
+  .po-hero__btns {
+    flex-direction: column;
+  }
+
+  .po-hero__features {
+    grid-template-columns: 1fr;
+  }
+
+  .btn {
+    width: 100%;
+    text-align: center;
+  }
+}

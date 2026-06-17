@@ -1,0 +1,189 @@
+.po-consult__wrapper {
+  background-color: var(--t-siniy);
+  background-image: url("../../image/consult-bg.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  border-radius: 40px;
+  padding: 40px;
+  color: var(--belyy);
+  position: relative;
+  min-height: 450px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.po-consult__wrapper:after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  width: 430px;
+  height: 480px;
+  background: url(../../image/person-bg.png) no-repeat;
+  right: 100px;
+  background-size: cover;
+}
+
+@media (max-width: 1024px) {
+  .po-consult__wrapper:after {
+    display: none;
+  }
+}
+
+.po-consult__content {
+  max-width: 660px;
+  position: relative;
+  z-index: 2;
+}
+
+.po-consult__title {
+  color: var(--belyy);
+  font-size: clamp(24px, 4vw, 32px);
+  margin-bottom: 20px;
+}
+
+.po-consult__descr {
+  font-size: 14px;
+  line-height: 1.5;
+  margin-bottom: 40px;
+  opacity: 0.9;
+  font-weight: 400;
+}
+
+.po-consult__form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.po-consult__inputs {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.po-consult__input {
+  background: rgba(255, 255, 255, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  border-radius: 12px;
+  padding: 20px 24px;
+  color: var(--belyy);
+  font-size: 18px;
+  outline: none;
+  transition: all 0.3s ease;
+  box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.po-consult__input::placeholder {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.po-consult__input:focus {
+  border-color: var(--belyy);
+  background: rgba(255, 255, 255, 0.25);
+}
+
+.po-consult__bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+  margin-top: 10px;
+}
+
+.po-consult__policy {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 12px;
+  max-width: 350px;
+  cursor: pointer;
+  position: relative;
+}
+
+.po-consult__checkbox-real {
+  width: 0;
+  height: 0;
+  opacity: 0;
+  position: absolute;
+  z-index: -1;
+}
+
+.po-consult__checkbox-custom {
+  flex-shrink: 0;
+  width: 24px;
+  height: 24px;
+  border: 2px solid var(--belyy);
+  border-radius: 4px;
+  position: relative;
+  transition: all 0.2s ease;
+}
+
+.po-consult__checkbox-real:checked + .po-consult__checkbox-custom {
+  background-color: var(--zelenyy);
+  border-color: var(--zelenyy);
+}
+
+.po-consult__checkbox-real:checked + .po-consult__checkbox-custom::after {
+  content: "";
+  position: absolute;
+  left: 6px;
+  top: 1px;
+  width: 6px;
+  height: 11px;
+  border: solid white;
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+}
+
+.po-consult__policy-text {
+  line-height: 1.3;
+}
+
+.po-consult__policy-text a {
+  text-decoration: underline;
+}
+
+.po-consult__btn {
+  background-color: var(--zelenyy);
+  color: var(--belyy);
+  padding: 14px;
+  max-width: 325px;
+  width: 100%;
+  border-radius: 8px;
+  font-weight: 400;
+  font-size: 16px;
+  white-space: nowrap;
+  transition: all 0.3s ease;
+}
+.po-consult__btn:hover {
+  opacity: 0.9;
+}
+
+@media (max-width: 992px) {
+  .po-consult__wrapper {
+    padding: 20px;
+    border-radius: 12px;
+    background-image: none; /* Скрываем фото на планшетах, если оно мешает тексту */
+    background: linear-gradient(90deg, var(--t-siniy) 0%, #1a5a7a 100%);
+  }
+
+  .po-consult__content {
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 768px) {
+  .po-consult__inputs {
+    grid-template-columns: 1fr;
+  }
+
+  .po-consult__bottom {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .po-consult__btn {
+    width: 100%;
+  }
+}
